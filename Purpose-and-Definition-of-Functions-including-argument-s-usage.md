@@ -1,4 +1,4 @@
-How to guide on def Image_Rec_single(image, event, iheight, iwidth, threshold, clicker, ispace=20, cropx=0, cropy=0, playarea=True)
+## Image_Rec_single(image, event, iheight, iwidth, threshold, clicker, ispace=20, cropx=0, cropy=0, playarea=True)
 
 image = A string value that is the name of the image file in single quotations (include the file type extension) e.g 'prawn_fish.png'.
 
