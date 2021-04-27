@@ -4,4 +4,18 @@ image = A string value that is the name of the image file in single quotations (
 
 event = A string value that is a short description of what the function is doing for a particular purpose e.g 'picking a fishing spot'.
 
-iheight = An integer that is the amount of pixels to pad from the x plane to the left e.g 
+iheight = An integer that is the amount of pixels to pad from the y plane starting at the centre e.g 20
+
+iwidth = An integer that is the amount of pixels to pad from the x plane to the centre e.g 20
+
+Threshold = a float number representing a percentage of how much the image should match within the screenshot. Usually 0.7 is a relative good match while accounting for changes in contrast and noise.
+
+Clicker = string indicator for determine which button from the mouse should be clicked 'left' , 'middle' or 'right'.
+
+Cropx = if the image is cropped how much was cropped from the left X plane of the screenshot in pixel length.
+
+Playarea = Boolean value to determine if by default the play area is the area to take the screenshot for or False if a custom cropped screenshot is used (use Cropx and Cropy)
+
+Cropx = if the image is cropped how much was cropped from the top Y plane of the screenshot in pixel length.
+
+
