@@ -18,4 +18,6 @@ Playarea = Boolean value to determine if by default the play area is the area to
 
 Cropx = if the image is cropped how much was cropped from the top Y plane of the screenshot in pixel length.
 
-
+## Invent_crop()
+Returns a screenshot cropped to only display the inventory space. Uses screen_Image(620, 480, 820, 750, 'inventshot.png')
+620 pixels from the left, 480 pixels from the top, 200 pixels wide and 270 pixels in height. Saves the cropped screenshot as 'inventshot.png' and saves to the main project.
