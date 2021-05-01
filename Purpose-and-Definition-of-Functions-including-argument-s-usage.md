@@ -28,7 +28,18 @@ Uses the global break to determine when to trigger the function which occurs bet
 At the end of the function it sets the global variable global_break to True which triggers the randomizer to reset and start again.
 
 ### random_inventory() 
-Function to randomly open the inventory tab using the F1 key. 
+Function to randomly open the inventory tab using the F4 key. 
 
 ### random_combat()
+Function to randomly open the combat style tab using the F1 key. 
+
+### random_skills()
 Function to randomly open the combat style tab using the F2 key. 
+
+### random_quests()
+Function to randomly open the combat style tab using the F3 key. 
+
+## resizeImage()
+Used to resize the cropped screenshot of the top left corner where text actions are displayed for attacking, mining, woodcutting, fishing, cooking etc. Doubles the size so the Image_to_text function can read the text easier.
+
+
