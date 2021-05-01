@@ -43,7 +43,7 @@ Function to randomly open the combat style tab using the F3 key.
 Used to resize the cropped screenshot of the top left corner where text actions are displayed for attacking, mining, woodcutting, fishing, cooking etc. Doubles the size so the Image_to_text function can read the text easier.
 
 
-## def Image_to_Text(preprocess, image):
+## Image_to_Text(preprocess, image):
 Preprocess is what preprocessing method will be applied to the image, 'thresh', 'adaptive' or 'blur'.
  
 Image is the name of the image file to apply image to text recognition to.
