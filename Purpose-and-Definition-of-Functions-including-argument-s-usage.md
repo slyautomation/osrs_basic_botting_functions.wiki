@@ -1,4 +1,8 @@
-## Image_Rec_single(image, event, iheight, iwidth, threshold, clicker, ispace=20, cropx=0, cropy=0, playarea=True)
+## image_Rec_clicker & Image_Rec_single(image, event, iheight, iwidth, threshold, clicker, ispace=20, cropx=0, cropy=0, playarea=True)
+
+Image_Rec_clicker finds all instances of the image for template matching and clicks on them.
+
+Image_Rec_single only find the first instance of the image for template matching and clicks on it.
 
 image = A string value that is the name of the image file in single quotations (include the file type extension) e.g 'prawn_fish.png'.
 
