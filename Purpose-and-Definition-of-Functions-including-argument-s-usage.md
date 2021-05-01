@@ -21,3 +21,10 @@ Cropx = if the image is cropped how much was cropped from the top Y plane of the
 ## Invent_crop()
 Returns a screenshot cropped to only display the inventory space. Uses screen_Image(620, 480, 820, 750, 'inventshot.png')
 620 pixels from the left, 480 pixels from the top, 200 pixels wide and 270 pixels in height. Saves the cropped screenshot as 'inventshot.png' and saves to the main project.
+
+## random_inventory()
+Function to randomly open the inventory tab using the F1 key. 
+
+Uses the global break to determine when to trigger the function which occurs between 300 and 2000 seconds, and may occur if it is chosen to be triggered out of the other 4 random functions also referenced.
+
+At the end of the function it sets the global variable global_break to True which triggers the randomizer to reset and start again.
