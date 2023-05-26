@@ -60,3 +60,20 @@ loads the image as a PIL/Pillow image, applies the image to text recognition usi
 
 returns the result
 
+## deposit_all_Bank():
+It sets the variable banker to the value 50.
+It generates a random floating-point number between 0.1 and 0.77 and assigns it to the variable b.
+It generates two random integers: x using random.randrange(480, 500) and y using random.randrange(626, 647).
+These random values determine the coordinates on the screen where the mouse cursor will move.
+It moves the mouse cursor to the coordinates (x, y) using pyautogui.moveTo(x, y, duration=b).
+The duration parameter specifies the time it takes to move the cursor to the new position.
+It generates another random floating-point number between 0.01 and 0.1 and assigns it to the variable b.
+It clicks the mouse at the coordinates (x, y) using pyautogui.click(x, y, duration=b, button='left').
+The duration parameter specifies the time it takes for the mouse click to be registered.
+The button parameter specifies the button used for the click (in this case, the left button).
+It generates a random floating-point number between 0.1 and 4.5 and assigns it to the variable c.
+It pauses the execution of the program for c seconds using time.sleep(c).
+This introduces a delay before further actions can be taken.
+
+Overall, this code snippet  automate the process of depositing items or resources into a bank in the RuneScape game. It moves the mouse cursor to a specific location, clicks the mouse, and then introduces a delay before continuing with other actions.
+
